@@ -1,0 +1,77 @@
+body{
+    display: flex;
+    justify-content: center;
+    
+}
+.dot1{
+    width: 20px;
+    height: 20px;
+
+    border-radius: 100%;
+    background-color: black;
+    border: 2px solid brown;
+    animation-name: loading-1;
+    animation-duration: 1s;
+    display: flex;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+    
+}
+.dot2{
+    width: 20px;
+    height: 20px;
+
+    border-radius: 100%;
+    background-color: black;
+    border: 2px solid brown;
+    animation-name: loading-2;
+    animation-duration: 1.5s;
+    display: flex;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+    
+}
+.dot3{
+    width: 20px;
+    height: 20px;
+
+    border-radius: 100%;
+    background-color: black;
+    border: 2px solid brown;
+    animation-name: loading-3;
+    animation-duration: 2s;
+    display: flex;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+    
+}
+@keyframes loading-1 {
+    from{
+        transform: translateY(0px);
+    }
+    to{
+        transform: translateY(-20px);
+    }
+}
+@keyframes loading-2 {
+    from{
+        transform: translateY(0px);
+    }
+    to{
+        transform: translateY(-20px);
+    }
+}
+@keyframes loading-3 {
+    from{
+        transform: translateY(0px);
+    }
+    to{
+        transform: translateY(-20px);
+    }
+}
